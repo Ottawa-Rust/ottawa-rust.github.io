@@ -30,7 +30,7 @@ Space is limited to 26 and we need a pizza count.  Any one of these works:
 
 - comment or 👍 on [issue #1](https://github.com/Ottawa-Rust/ottawa-rust.github.io/issues/1)
 - email [rsvp@ottawa-rust.ca](mailto:rsvp@ottawa-rust.ca)
-- Meetup: <!-- TODO: paste the event URL here once the Meetup event is published -->not open yet
+- [Meetup](https://www.meetup.com/meetup-group-bdcioynp/events/317381571/)
 
 Meetup only seats 10 for us, so if it shows as full use GitHub or email
 instead.  We have 26 seats.
