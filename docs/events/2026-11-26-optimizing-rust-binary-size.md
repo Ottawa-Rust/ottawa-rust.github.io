@@ -24,6 +24,8 @@ use in production.
 | **Cost** | Free |
 | **Capacity** | 26 people |
 
+Room W101B: go straight from the main entrance and to the left, you will see the gate with a water fountain on the right and wash room on the left.
+
 ## RSVP
 
 Space is limited to 26 and we need a pizza count.  Any one of these works:
