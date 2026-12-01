@@ -14,6 +14,10 @@ feature flags to make a real-world binary 90% smaller. It ends with
 `no_std` tricks that get Hello World to 1.9 KB, and with the settings to
 use in production.
 
+## Slide Deck
+
+[Slide Deck from Oğuz's presentation](Shttps://groups.io/g/ottawa-rust/message/1)
+
 ## Details
 
 | | |
